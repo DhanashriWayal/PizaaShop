@@ -1,0 +1,53 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site.master.cs" Inherits="PizzaShopPro.SiteMaster" %>
+
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <title>🍕 Mario's Premium Pizza</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="Styles/Site.css" rel="stylesheet" />
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <header>
+            <div class="navbar">
+                <div class="container">
+                    <h1>🍕 MARIO'S PREMIUM PIZZA</h1>
+                    <nav>
+                        <ul>
+                            <li><asp:HyperLink runat="server" NavigateUrl="~/Default.aspx">Home</asp:HyperLink></li>
+                            <li><asp:HyperLink runat="server" NavigateUrl="~/Pages/Menu.aspx">Menu</asp:HyperLink></li>
+                            <li>
+                                <asp:HyperLink ID="lnkOrder" runat="server" NavigateUrl="~/Pages/Order.aspx">
+                                    Order Online <span id="cartCount" runat="server" class="cart-counter">0</span>
+                                </asp:HyperLink>
+                            </li>
+                            <li><asp:HyperLink runat="server" NavigateUrl="~/Pages/Tracking.aspx">Track Order</asp:HyperLink></li>
+                            <li><asp:HyperLink runat="server" NavigateUrl="~/Pages/Contact.aspx">Contact</asp:HyperLink></li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+        </header>
+        
+        <main>
+            <asp:ContentPlaceHolder ID="MainContent" runat="server">
+            </asp:ContentPlaceHolder>
+        </main>
+        
+        <footer>
+            <div class="container">
+                <div class="social-links">
+                    <a href="#">📘 Facebook</a> | 
+                    <a href="#">📷 Instagram</a> | 
+                    <a href="#">🐦 Twitter</a>
+                </div>
+                <p>&copy; 2024 Mario's Premium Pizza. Crafted with ❤️ and 🍕</p>
+                <p>🕒 Open Daily: 11AM - 11PM | 🚚 Free Delivery on orders above $25</p>
+            </div>
+        </footer>
+    </form>
+</body>
+</html>
